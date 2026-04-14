@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services – Consulting IT Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="services.css" />
+    <link rel="icon" href="../assets/It-logo.webp" />
+  </head>
+  <body style="background: #fff">
+    <div id="menuOverlay"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="/" class="nav-logo">
+        <div class="logo-icon">CI</div>
+        <span>Consulting IT Pro</span>
+      </a>
+      <ul class="nav-links" id="desktopLinks">
+        <li><a href="/" data-i18n="nav_home">Accueil</a></li>
+        <li><a href="/a-propos" data-i18n="nav_about">À Propos</a></li>
+        <li>
+          <a href="/services" data-i18n="nav_services" class="active"
+            >Services</a
+          >
+        </li>
+        <!-- <li><a href="/equipe" data-i18n="nav_team">Notre Équipe</a></li> -->
+      </ul>
+      <div class="nav-right">
+        <button class="lang-badge" id="langToggle" type="button">FR</button>
+        <a href="/contact" class="btn-contact" data-i18n="nav_contact"
+          >Contact</a
+        >
+        <button
+          class="hamburger"
+          id="hamburger"
+          type="button"
+          aria-label="Menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU PANEL -->
+    <div class="mobile-panel" id="navLinks">
+      <button
+        class="menu-close"
+        id="menuClose"
+        type="button"
+        aria-label="Fermer"
+      >
+        ✕
+      </button>
+      <a href="/" data-i18n="nav_home">Accueil</a>
+      <a href="/a-propos" data-i18n="nav_about">À Propos</a>
+      <a href="/services" data-i18n="nav_services">Services</a>
+      <!-- <a href="/equipe" data-i18n="nav_team">Notre Équipe</a> -->
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="svc-hero">
+      <h1 class="svc-hero-title" data-i18n-html="svc_title">
+        Nos <em>Services</em>
+      </h1>
+      <p class="svc-hero-sub" data-i18n="svc_sub">
+        Une gamme complète de services technologiques : du conseil à
+        l'exécution, jusqu'au support.
+      </p>
+    </section>
+
+    <!-- SERVICE ROWS -->
+    <section class="svc-list">
+      <!-- 1. Conseil (image left, text right) -->
+      <div class="svc-card reveal">
+        <div class="svc-card-left svc-img-wrap">
+          <img
+            src="https://plus.unsplash.com/premium_photo-1661762503491-815404e48a7d?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Conseil IT"
+          />
+        </div>
+        <div class="svc-card-right">
+          <p class="svc-tag" data-i18n="svc1_tag">Stratégie IT</p>
+          <h2 data-i18n-html="svc1_title_html">
+            Conseil en <em>Stratégie</em><br />et Organisation
+          </h2>
+          <ul class="svc-bullets">
+            <li data-i18n-html="svc1_b1">
+              <strong>Audit des systèmes d'information</strong> : Analyse
+              approfondie de vos infrastructures IT existantes.
+            </li>
+            <li data-i18n-html="svc1_b2">
+              <strong>Conseils en transformation numérique</strong> :
+              Accompagnement pour optimiser vos processus grâce à des solutions
+              innovantes.
+            </li>
+            <li data-i18n-html="svc1_b3">
+              <strong>Gestion des risques IT</strong> : Identification et
+              atténuation des risques liés à la cybersécurité et à la conformité
+              réglementaire.
+            </li>
+            <li data-i18n-html="svc1_b4">
+              <strong>Gestion de projet</strong> : Élaboration, planification et
+              suivi de projets IT complexes.
+            </li>
+          </ul>
+          <a href="/contact" class="svc-cta-btn" data-i18n="svc_cta"
+            >Learn More →</a
+          >
+        </div>
+      </div>
+
+      <!-- 2. Freelance (text left, image right) -->
+      <div class="svc-card svc-card-reverse reveal">
+        <div class="svc-card-right">
+          <p class="svc-tag" data-i18n="svc3_tag">Talents IT</p>
+          <h2 data-i18n-html="svc3_title_html">
+            Services de <em>Freelance</em><br />et Consultants IT
+          </h2>
+          <ul class="svc-bullets">
+            <li data-i18n-html="svc3_b1">
+              <strong>Mise à disposition de talents IT</strong> : Profitez
+              d'experts indépendants spécialisés en développement, architecture
+              réseau, gestion de bases de données, et plus.
+            </li>
+            <li data-i18n-html="svc3_b2">
+              <strong>Consulting ponctuel</strong> : Intervention rapide pour
+              répondre à des besoins spécifiques ou résoudre des problèmes
+              techniques complexes.
+            </li>
+            <li data-i18n-html="svc3_b3">
+              <strong>Assistance technique</strong> : Services à la demande pour
+              assurer la continuité de vos opérations.
+            </li>
+          </ul>
+          <a href="/contact" class="svc-cta-btn" data-i18n="svc_cta"
+            >Learn More →</a
+          >
+        </div>
+        <div class="svc-card-left svc-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&q=80"
+            alt="Freelance IT"
+          />
+        </div>
+      </div>
+
+      <!-- 3. Infogérance (image left, text right) -->
+      <div class="svc-card reveal">
+        <div class="svc-card-left svc-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80"
+            alt="Infogérance"
+          />
+        </div>
+        <div class="svc-card-right">
+          <p class="svc-tag" data-i18n="svc5_tag">Infogérance IT</p>
+          <h2 data-i18n-html="svc5_title_html">
+            <em>Infogérance</em><br />et Support Technique
+          </h2>
+          <ul class="svc-bullets">
+            <li data-i18n-html="svc5_b1">
+              <strong>Gestion externalisée des infrastructures IT</strong> :
+              Surveillance, maintenance et mise à jour de vos serveurs, réseaux
+              et applications.
+            </li>
+            <li data-i18n-html="svc5_b2">
+              <strong>Support technique 24/7</strong> : Assistance rapide pour
+              résoudre les incidents techniques.
+            </li>
+            <li data-i18n-html="svc5_b3">
+              <strong>Sauvegarde et récupération de données</strong> : Mise en
+              place de solutions robustes pour sécuriser vos données critiques.
+            </li>
+            <li data-i18n-html="svc5_b4">
+              <strong>Solutions cloud</strong> : Migration et gestion
+              d'infrastructures cloud pour plus de flexibilité et de
+              scalabilité.
+            </li>
+          </ul>
+          <a href="/contact" class="svc-cta-btn" data-i18n="svc_cta"
+            >Learn More →</a
+          >
+        </div>
+      </div>
+
+      <!-- 4. Gestion Projets (text left, image right) -->
+      <div class="svc-card svc-card-reverse reveal">
+        <div class="svc-card-right">
+          <p class="svc-tag" data-i18n="svc2_tag">Projets IT</p>
+          <h2 data-i18n-html="svc2_title_html">
+            <em>Gestion</em> de Projets IT
+          </h2>
+          <ul class="svc-bullets">
+            <li data-i18n-html="svc2_b1">
+              <strong>Développement sur mesure</strong> : Création de solutions
+              logicielles adaptées à vos besoins.
+            </li>
+            <li data-i18n-html="svc2_b2">
+              <strong>Intégration de systèmes</strong> : Assurez la
+              compatibilité entre vos outils existants et de nouvelles
+              applications.
+            </li>
+            <li data-i18n-html="svc2_b3">
+              <strong>Pilotage de projets</strong> : Suivi rigoureux pour
+              garantir le respect des délais, des budgets et des objectifs.
+            </li>
+          </ul>
+          <a href="/contact" class="svc-cta-btn" data-i18n="svc_cta"
+            >Learn More →</a
+          >
+        </div>
+        <div class="svc-card-left svc-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=800&q=80"
+            alt="Gestion Projets"
+          />
+        </div>
+      </div>
+
+      <!-- 5. Achat Matériel (image left, text right) -->
+      <div class="svc-card reveal">
+        <div class="svc-card-left svc-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=800&q=80"
+            alt="Matériel IT"
+          />
+        </div>
+        <div class="svc-card-right">
+          <p class="svc-tag" data-i18n="svc4_tag">Matériel IT</p>
+          <h2 data-i18n-html="svc4_title_html">
+            <em>Achat et Vente</em><br />de Matériel Informatique
+          </h2>
+          <ul class="svc-bullets">
+            <li data-i18n-html="svc4_b1">
+              <strong>Fourniture de matériel informatique</strong> :
+              Ordinateurs, serveurs, équipements réseau, périphériques, et plus
+              encore.
+            </li>
+            <li data-i18n-html="svc4_b2">
+              <strong>Solutions personnalisées</strong> : Conseils pour choisir
+              le matériel adapté à vos besoins professionnels.
+            </li>
+            <li data-i18n-html="svc4_b3">
+              <strong>Recyclage et valorisation de matériel IT</strong> : Rachat
+              et gestion de vos anciens équipements pour une démarche
+              écoresponsable.
+            </li>
+          </ul>
+          <a href="/contact" class="svc-cta-btn" data-i18n="svc_cta"
+            >Learn More →</a
+          >
+        </div>
+      </div>
+
+      <!-- 6. Formation (text left, image right) -->
+      <div class="svc-card svc-card-reverse reveal">
+        <div class="svc-card-right">
+          <p class="svc-tag" data-i18n="svc6_tag">Payroll Services</p>
+          <h2 data-i18n-html="svc6_title_html">
+            <em>Formation</em> et<br />Accompagnement
+          </h2>
+          <ul class="svc-bullets">
+            <li data-i18n-html="svc6_b1">
+              <strong>Formation des équipes</strong> : Programmes adaptés pour
+              renforcer les compétences IT de vos collaborateurs.
+            </li>
+            <li data-i18n-html="svc6_b2">
+              <strong>Assistance au changement</strong> : Accompagnement lors de
+              la mise en œuvre de nouvelles technologies ou outils.
+            </li>
+          </ul>
+          <a href="/contact" class="svc-cta-btn" data-i18n="svc_cta"
+            >Learn More →</a
+          >
+        </div>
+        <div class="svc-card-left svc-img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80"
+            alt="Formation"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process-section">
+      <h2
+        class="section-title text-center reveal"
+        data-i18n="svc_process_title"
+      >
+        Notre process
+      </h2>
+      <p class="process-sub text-center reveal" data-i18n="svc_process_sub">
+        Une méthode simple pour livrer vite, propre et sans stress.
+      </p>
+      <div class="process-steps reveal">
+        <div class="process-step">
+          <span class="step-num">01</span>
+          <h4 data-i18n="svc_step1_title">Recherche</h4>
+          <p data-i18n="svc_step1_text">
+            On clarifie vos besoins, objectifs et contraintes.
+          </p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">02</span>
+          <h4 data-i18n="svc_step2_title">Plan</h4>
+          <p data-i18n="svc_step2_text">
+            On propose une feuille de route claire + planning.
+          </p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">03</span>
+          <h4 data-i18n="svc_step3_title">Exécution</h4>
+          <p data-i18n="svc_step3_text">
+            On exécute, on teste, on ajuste avec vous.
+          </p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">04</span>
+          <h4 data-i18n="svc_step4_title">Livraison</h4>
+          <p data-i18n="svc_step4_text">
+            Livraison + documentation + transfert.
+          </p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">05</span>
+          <h4 data-i18n="svc_step5_title">Support</h4>
+          <p data-i18n="svc_step5_text">
+            On reste disponible pour le support et l'évolution.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="svc-cta-band reveal">
+      <h2 data-i18n="svc_cta_title">Un projet en tête ?</h2>
+      <p data-i18n="svc_cta_sub">
+        Contactez-nous pour un devis ou une discussion rapide.
+      </p>
+      <div class="svc-cta-btns-wrap">
+        <a href="/contact" class="btn-primary" data-i18n="svc_cta_btn1"
+          >Demander un devis →</a
+        >
+        <a href="/contact" class="btn-outline" data-i18n="svc_cta_btn2"
+          >Nous contacter</a
+        >
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <div class="footer-cta">
+        <div class="footer-cta-left">
+          <p data-i18n-html="footer_cta_text">
+            Optimisez vos projets grâce à nos<br />services personnalisés.
+          </p>
+          <div class="footer-cta-btns">
+            <a href="/contact" class="btn-primary" data-i18n="footer_cta_btn1"
+              >Réserver un appel</a
+            >
+            <a href="/contact" class="btn-outline" data-i18n="footer_cta_btn2"
+              >Contactez-nous</a
+            >
+          </div>
+        </div>
+        <div style="flex: 1; min-width: 220px">
+          <h4
+            style="
+              color: #fff;
+              font-family: var(--font-head);
+              font-size: 0.85rem;
+              letter-spacing: 0.1em;
+              text-transform: uppercase;
+              margin-bottom: 0.5rem;
+            "
+            data-i18n="footer_side_title"
+          >
+            Des Solutions Innovantes, sur Mesure.
+          </h4>
+          <ul class="footer-contact">
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                <polyline points="9,22 9,12 15,12 15,22" />
+              </svg>
+              <span
+                >BATIMENT B9 AGATHE 44 RUE MAURICE<br />DE BROGLIE 93600
+                AULNAY-SOUS-BOIS,<br />
+                FRANCE</span
+              >
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.08-1.08a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"
+                />
+              </svg>
+              <span>+33 6 44 68 15 19</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>
+                <a
+                  href="mailto:direction@tc-consulting.tech?subject=Consulting IT Inquiry"
+                >
+                  direction@tc-consulting.tech
+                </a>
+              </span>
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo"
+            ><div class="logo-icon">CI</div>
+            <span>Consulting IT Pro</span></a
+          >
+          <p data-i18n="footer_brand_text">
+            Votre partenaire de confiance pour toutes vos solutions
+            informatiques.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav_title">Navigation</h4>
+          <ul>
+            <li><a href="/" data-i18n="nav_home">Accueil</a></li>
+            <li><a href="/a-propos" data-i18n="nav_about">À Propos</a></li>
+            <li><a href="/services" data-i18n="nav_services">Services</a></li>
+            <!-- <li><a href="/equipe" data-i18n="nav_team">Notre Équipe</a></li> -->
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_legal_title">Légal</h4>
+          <ul>
+            <li>
+              <a href="/mentions-legales" data-i18n="legal_1"
+                >Mentions Légales</a
+              >
+            </li>
+            <li>
+              <a href="/confidentialite" data-i18n="legal_2">Confidentialité</a>
+            </li>
+            <li>
+              <a href="/conditions-generales" data-i18n="legal_3"
+                >Conditions Générales</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© Consulting IT. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script src="services.js"></script>
+  </body>
+</html>

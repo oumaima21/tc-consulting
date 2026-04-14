@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>À Propos – Consulting IT Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="about.css" />
+    <link rel="icon" href="../assets/It-logo.webp" />
+  </head>
+  <body>
+    <div id="menuOverlay"></div>
+
+    <!-- NAV (identical to index.html) -->
+    <nav id="navbar">
+      <a href="/" class="nav-logo">
+        <div class="logo-icon">CI</div>
+        <span>Consulting IT Pro</span>
+      </a>
+      <ul class="nav-links" id="desktopLinks">
+        <li><a href="/" data-i18n="nav_home">Accueil</a></li>
+        <li>
+          <a href="/a-propos" data-i18n="nav_about" class="active">À Propos</a>
+        </li>
+        <li><a href="/services" data-i18n="nav_services">Services</a></li>
+        <!-- <li><a href="/equipe" data-i18n="nav_team">Notre Équipe</a></li> -->
+      </ul>
+      <div class="nav-right">
+        <button class="lang-badge" id="langToggle" type="button">FR</button>
+        <a href="/contact" class="btn-contact" data-i18n="nav_contact"
+          >Contact</a
+        >
+        <button
+          class="hamburger"
+          id="hamburger"
+          type="button"
+          aria-label="Menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU PANEL -->
+    <div class="mobile-panel" id="navLinks">
+      <button
+        class="menu-close"
+        id="menuClose"
+        type="button"
+        aria-label="Fermer"
+      >
+        ✕
+      </button>
+      <a href="/" data-i18n="nav_home">Accueil</a>
+      <a href="/a-propos" data-i18n="nav_about">À Propos</a>
+      <a href="/services" data-i18n="nav_services">Services</a>
+      <!-- <a href="/equipe" data-i18n="nav_team">Notre Équipe</a> -->
+    </div>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <p class="hero-eyebrow" data-i18n="ap_eyebrow">À Propos De Nous</p>
+      <h1 class="hero-title" data-i18n-html="ap_title">
+        <em>Simplifiez</em> Vos Projets avec des
+        <em>Solutions IT</em> Professionnelles
+      </h1>
+      <p class="hero-sub" data-i18n="ap_sub">
+        Notre expertise couvre une gamme complète de services, allant du
+        consulting IT à l'infogérance, en passant par le freelancing et la
+        gestion de projets.
+      </p>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats-section reveal">
+      <div class="stat-item">
+        <span class="stat-num" data-i18n="ap_stat1_num">75 %</span>
+        <span class="stat-label" data-i18n="ap_stat1_label"
+          >Expérience avec des clients internationaux.</span
+        >
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-i18n="ap_stat2_num">87 %</span>
+        <span class="stat-label" data-i18n="ap_stat2_label"
+          >Collaborateurs certifiés dans diverses spécialisations IT</span
+        >
+      </div>
+      <div class="stat-item">
+        <span class="stat-num" data-i18n="ap_stat3_num">90 %</span>
+        <span class="stat-label" data-i18n="ap_stat3_label"
+          >Projets livrés dans les délais</span
+        >
+      </div>
+    </section>
+
+    <!-- PARCOURS TIMELINE -->
+    <section class="parcours-section">
+      <h2
+        class="section-title text-center reveal"
+        data-i18n-html="ap_parcours_title"
+      >
+        Notre <em>parcours</em>
+      </h2>
+      <p class="section-sub text-center reveal" data-i18n="ap_parcours_sub">
+        Quelques étapes clés.
+      </p>
+      <div class="timeline reveal">
+        <div class="timeline-col left-col">
+          <div class="tl-card reveal-left">
+            <span class="tl-tag" data-i18n="ap_tl1_tag">Confiance</span>
+            <h4 data-i18n="ap_tl1_title">Expertise reconnue</h4>
+            <p data-i18n="ap_tl1_text">
+              Une équipe de consultants expérimentés dans des secteurs variés.
+            </p>
+          </div>
+          <div class="tl-card reveal-left">
+            <span class="tl-tag" data-i18n="ap_tl3_tag">Performance</span>
+            <h4 data-i18n="ap_tl3_title">Transparence</h4>
+            <p data-i18n="ap_tl3_text">
+              Des services clairs et des résultats mesurables.
+            </p>
+          </div>
+          <div class="tl-card reveal-left">
+            <span class="tl-tag" data-i18n="ap_tl5_tag"
+              >Innovation constante</span
+            >
+            <h4 data-i18n="ap_tl5_title">Innovation constante</h4>
+            <p data-i18n="ap_tl5_text">
+              Nous intégrons les dernières technologies et méthodologies pour
+              vous offrir des solutions à la pointe de l'innovation.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-spine">
+          <div class="spine-line"></div>
+          <div class="spine-dot"></div>
+          <div class="spine-dot"></div>
+          <div class="spine-dot"></div>
+          <div class="spine-dot"></div>
+          <div class="spine-dot"></div>
+        </div>
+        <div class="timeline-col right-col">
+          <div class="tl-card reveal-right tl-offset">
+            <span class="tl-tag" data-i18n="ap_tl2_tag"
+              >Solutions sur mesure</span
+            >
+            <h4 data-i18n="ap_tl2_title">Flexibilité</h4>
+            <p data-i18n="ap_tl2_text">
+              Solutions adaptées à vos besoins, qu'ils soient ponctuels ou
+              stratégiques.
+            </p>
+          </div>
+          <div class="tl-card reveal-right tl-offset">
+            <span class="tl-tag" data-i18n="ap_tl4_tag">Agilité</span>
+            <h4 data-i18n="ap_tl4_title">Approche personnalisée</h4>
+            <p data-i18n="ap_tl4_text">
+              Une écoute attentive pour répondre précisément à vos objectifs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section class="mv-section">
+      <div class="mv-card reveal-left">
+        <div class="mv-dot"></div>
+        <h4 data-i18n="ap_mission_title">Notre mission</h4>
+        <p data-i18n="ap_mission_text">
+          Nous offrons des services complets en gestion de projets IT, vente de
+          matériel informatique, formation, conseil stratégique et infogérance.
+        </p>
+      </div>
+      <div class="mv-card reveal-right">
+        <div class="mv-dot"></div>
+        <h4 data-i18n="ap_vision_title">Notre vision</h4>
+        <p data-i18n="ap_vision_text">
+          Notre expertise en freelance et support technique vous aide à
+          optimiser vos ressources et à garantir la performance de vos systèmes,
+          tout en accompagnant vos équipes tout au long du processus.
+        </p>
+      </div>
+    </section>
+
+    <!-- TEAM CTA BANNER -->
+    <section class="team-banner reveal">
+      <div class="team-banner-inner">
+        <h2 data-i18n-html="ap_banner_title">
+          Découvrez les personnes derrière vos <em>chiffres.</em>
+        </h2>
+        <p data-i18n="ap_banner_text">
+          Notre équipe expérimentée propose une gamme complète de solutions IT,
+          comprenant la gestion de projets, le conseil IT, les services
+          freelances, la gestion d'infrastructures et le support technique. Nous
+          nous spécialisons dans l'optimisation de vos opérations,
+          l'amélioration de la transformation numérique et la fourniture de
+          l'expertise nécessaire pour optimiser vos systèmes technologiques.
+        </p>
+        <p data-i18n="ap_banner_text2">
+          Nous nous concentrons sur la fourniture de solutions sur mesure avec
+          précision, efficacité et un soutien continu, vous permettant de vous
+          concentrer sur la croissance de votre entreprise. Découvrez une
+          gestion IT fluide, des infrastructures fiables et des conseils
+          d'experts, le tout soutenu par une équipe dédiée à votre succès.
+        </p>
+      </div>
+    </section>
+
+    <!-- TEAM GRID -->
+    <section class="team-section">
+      <h2
+        class="section-title text-center reveal"
+        data-i18n-html="ap_team_title"
+      >
+        Notre <em>équipe</em>
+      </h2>
+      <p class="section-sub text-center reveal" data-i18n="ap_team_sub">
+        Des experts passionnés à ton service.
+      </p>
+      <div class="team-grid reveal">
+        <div class="team-card">
+          <div class="team-avatar">SG</div>
+          <div class="team-info">
+            <p class="team-name" data-i18n="ap_member1_name">
+              Secrétaire général
+            </p>
+            <p class="team-role" data-i18n="ap_member1_role">Tc-Consultant</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">DF</div>
+          <div class="team-info">
+            <p class="team-name" data-i18n="ap_member2_name">
+              Directeur financier
+            </p>
+            <p class="team-role" data-i18n="ap_member2_role">Tc-Consultant</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar">DO</div>
+          <div class="team-info">
+            <p class="team-name" data-i18n="ap_member3_name">
+              Directeur des opérations
+            </p>
+            <p class="team-role" data-i18n="ap_member3_role">Tc-Consultant</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FOOTER BAND -->
+    <section class="cta-band reveal">
+      <h2 data-i18n-html="ap_cta_title">Prêt(e) à <em>collaborer ?</em></h2>
+      <p data-i18n="ap_cta_sub">
+        Parle-nous de ton projet – on te répond vite avec une proposition
+        claire.
+      </p>
+      <div class="cta-band-btns">
+        <a href="/contact" class="btn-primary" data-i18n="ap_cta_btn1"
+          >Contact</a
+        >
+        <a href="/services" class="btn-outline" data-i18n="ap_cta_btn2"
+          >Voir services</a
+        >
+      </div>
+    </section>
+
+    <!-- FOOTER (identical to index.html) -->
+    <footer id="contact">
+      <div class="footer-cta">
+        <div class="footer-cta-left">
+          <p data-i18n-html="footer_cta_text">
+            Optimisez vos projets grâce à nos<br />services personnalisés.
+          </p>
+          <div class="footer-cta-btns">
+            <a href="/contact" class="btn-primary" data-i18n="footer_cta_btn1"
+              >Réserver un appel</a
+            >
+            <a href="/contact" class="btn-outline" data-i18n="footer_cta_btn2"
+              >Contactez-nous</a
+            >
+          </div>
+        </div>
+        <div style="flex: 1; min-width: 220px">
+          <h4
+            style="
+              color: #fff;
+              font-family: var(--font-head);
+              font-size: 0.85rem;
+              letter-spacing: 0.1em;
+              text-transform: uppercase;
+              margin-bottom: 0.5rem;
+            "
+            data-i18n="footer_side_title"
+          >
+            Des Solutions Innovantes, sur Mesure.
+          </h4>
+          <ul class="footer-contact">
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                <polyline points="9,22 9,12 15,12 15,22" />
+              </svg>
+              <span
+                >BATIMENT B9 AGATHE 44 RUE MAURICE<br />DE BROGLIE 93600
+                AULNAY-SOUS-BOIS,<br />
+                FRANCE</span
+              >
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.08-1.08a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"
+                />
+              </svg>
+              <span>+33 6 44 68 15 19</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>
+                <a
+                  href="mailto:direction@tc-consulting.tech?subject=Consulting IT Inquiry"
+                >
+                  direction@tc-consulting.tech
+                </a></span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo"
+            ><div class="logo-icon">CI</div>
+            <span>Consulting IT Pro</span></a
+          >
+          <p data-i18n="footer_brand_text">
+            Votre partenaire de confiance pour toutes vos solutions
+            informatiques. Nous transformons vos défis technologiques en
+            opportunités de croissance.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav_title">Navigation</h4>
+          <ul>
+            <li><a href="/" data-i18n="nav_home">Accueil</a></li>
+            <li><a href="/a-propos" data-i18n="nav_about">À Propos</a></li>
+            <li><a href="/services" data-i18n="nav_services">Services</a></li>
+            <!-- <li><a href="/equipe" data-i18n="nav_team">Notre Équipe</a></li> -->
+            <li>
+              <a href="/#testimonials" data-i18n="footer_testimonials"
+                >Témoignages</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_legal_title">Légal</h4>
+          <ul>
+            <li>
+              <a href="/mentions-legales" data-i18n="legal_1"
+                >Mentions Légales</a
+              >
+            </li>
+            <li>
+              <a href="/confidentialite" data-i18n="legal_2">Confidentialité</a>
+            </li>
+            <li>
+              <a href="/conditions-generales" data-i18n="legal_3"
+                >Conditions Générales</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© Consulting IT. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script src="about.js"></script>
+  </body>
+</html>

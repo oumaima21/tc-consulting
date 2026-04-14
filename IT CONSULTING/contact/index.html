@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact – Consulting IT Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <link rel="icon" href="../assets/It-logo.webp" />
+  </head>
+  <body>
+    <div id="menuOverlay"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a href="/" class="nav-logo">
+        <div class="logo-icon">CI</div>
+        <span>Consulting IT Pro</span>
+      </a>
+      <ul class="nav-links" id="desktopLinks">
+        <li><a href="/" data-i18n="nav_home">Accueil</a></li>
+        <li><a href="/a-propos" data-i18n="nav_about">À Propos</a></li>
+        <li><a href="/services" data-i18n="nav_services">Services</a></li>
+        <!-- <li><a href="/equipe" data-i18n="nav_team">Notre Équipe</a></li> -->
+      </ul>
+      <div class="nav-right">
+        <button class="lang-badge" id="langToggle" type="button">FR</button>
+        <a
+          href="/contact"
+          class="btn-contact btn-contact-active"
+          data-i18n="nav_contact"
+          >Contact</a
+        >
+        <button
+          class="hamburger"
+          id="hamburger"
+          type="button"
+          aria-label="Menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU PANEL -->
+    <div class="mobile-panel" id="navLinks">
+      <button
+        class="menu-close"
+        id="menuClose"
+        type="button"
+        aria-label="Fermer"
+      >
+        &#x2715;
+      </button>
+      <a href="/" data-i18n="nav_home">Accueil</a>
+      <a href="/a-propos" data-i18n="nav_about">À Propos</a>
+      <a href="/services" data-i18n="nav_services">Services</a>
+      <!-- <a href="/equipe" data-i18n="nav_team">Notre Équipe</a> -->
+      <!-- <a href="/contact" data-i18n="nav_contact">Contact</a> -->
+    </div>
+
+    <!-- CONTACT MAIN -->
+    <main class="contact-main">
+      <!-- HERO -->
+      <div class="contact-hero">
+        <h1 class="contact-title reveal" data-i18n-html="contact_title">
+          Des questions sur <em>vos projets&nbsp;IT</em><br />
+        </h1>
+        <p class="contact-sub reveal" data-i18n="contact_sub">
+          Notre équipe est là pour vous guider à chaque étape. N'hésitez pas à
+          nous contacter dès aujourd'hui, nous sommes à votre disposition par
+          simple appel ou clic !
+        </p>
+      </div>
+
+      <!-- FORM + SIDEBAR GRID -->
+      <div class="contact-grid">
+        <!-- LEFT: FORM -->
+        <div class="contact-form-card reveal">
+          <div class="form-row-2">
+            <div class="form-group">
+              <label data-i18n="contact_name_label"
+                >Nom complet <span class="req">*</span></label
+              >
+              <input
+                type="text"
+                id="contactName"
+                data-i18n-placeholder="contact_name_ph"
+                placeholder="Nom complet"
+                autocomplete="name"
+              />
+            </div>
+            <div class="form-group">
+              <label data-i18n="contact_email_label"
+                >Email <span class="req">*</span></label
+              >
+              <input
+                type="email"
+                id="contactEmail"
+                data-i18n-placeholder="contact_email_ph"
+                placeholder="ex: contact@entreprise.com"
+                autocomplete="email"
+              />
+            </div>
+          </div>
+          <div class="form-group">
+            <label data-i18n="contact_msg_label"
+              >Décrivez votre besoin <span class="req">*</span></label
+            >
+            <textarea
+              id="contactMsg"
+              rows="7"
+              data-i18n-placeholder="contact_msg_ph"
+              placeholder="Objectif, contexte, délais, contraintes…"
+            ></textarea>
+          </div>
+          <button class="contact-submit" id="contactSubmit" type="button">
+            <span data-i18n="contact_submit">Envoyer le message</span>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </button>
+          <p class="form-success" id="formSuccess" data-i18n="contact_success">
+            &#x2713; Message envoyé ! Nous vous répondrons dans les 24–48h.
+          </p>
+          <p class="form-error" id="formError" data-i18n="contact_error">
+            Veuillez remplir tous les champs obligatoires.
+          </p>
+        </div>
+
+        <!-- RIGHT: SIDEBAR -->
+        <div class="contact-sidebar">
+          <div class="sidebar-card reveal-right">
+            <h3 data-i18n="contact_info_title">Contact</h3>
+            <a href="mailto:direction@tc-consulting.tech" class="info-item">
+              <div class="info-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <p class="info-label" data-i18n="contact_email_lbl">Email</p>
+                <p class="info-value">direction@tc-consulting.tech</p>
+              </div>
+            </a>
+            <a href="tel:+33644681519" class="info-item">
+              <div class="info-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.08-1.08a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <p class="info-label" data-i18n="contact_phone_lbl">
+                  Téléphone
+                </p>
+                <p class="info-value">+33 6 44 68 15 19</p>
+              </div>
+            </a>
+          </div>
+
+          <div
+            class="sidebar-card reveal-right"
+            style="transition-delay: 0.12s"
+          >
+            <h3 data-i18n="contact_why_title">Pourquoi nous contacter</h3>
+            <div class="why-item">
+              <span class="why-dot"></span>
+              <div>
+                <p class="why-title" data-i18n="contact_why1_title">
+                  Réponse rapide
+                </p>
+                <p class="why-text" data-i18n="contact_why1_text">
+                  Retour sous 24–48h ouvrées.
+                </p>
+              </div>
+            </div>
+            <div class="why-item">
+              <span class="why-dot"></span>
+              <div>
+                <p class="why-title" data-i18n="contact_why2_title">
+                  Expertise
+                </p>
+                <p class="why-text" data-i18n="contact_why2_text">
+                  Conseils clairs + solutions sur mesure.
+                </p>
+              </div>
+            </div>
+            <div class="why-item">
+              <span class="why-dot"></span>
+              <div>
+                <p class="why-title" data-i18n="contact_why3_title">
+                  Disponibilité
+                </p>
+                <p class="why-text" data-i18n="contact_why3_text">
+                  Une équipe dédiée à votre succès.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-cta">
+        <div class="footer-cta-left">
+          <p data-i18n-html="footer_cta_text">
+            Optimisez vos projets grâce à nos<br />services personnalisés.
+          </p>
+          <div class="footer-cta-btns">
+            <a href="/contact" class="btn-primary" data-i18n="footer_cta_btn1"
+              >Réserver un appel</a
+            >
+            <a href="/contact" class="btn-outline" data-i18n="footer_cta_btn2"
+              >Contactez-nous</a
+            >
+          </div>
+        </div>
+        <div style="flex: 1; min-width: 220px">
+          <h4
+            style="
+              color: #fff;
+              font-family: var(--font-head);
+              font-size: 0.85rem;
+              letter-spacing: 0.1em;
+              text-transform: uppercase;
+              margin-bottom: 0.5rem;
+            "
+            data-i18n="footer_side_title"
+          >
+            Des Solutions Innovantes, sur Mesure.
+          </h4>
+          <ul class="footer-contact">
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                <polyline points="9,22 9,12 15,12 15,22" />
+              </svg>
+              <span
+                >BATIMENT B9 AGATHE 44 RUE MAURICE<br />DE BROGLIE 93600
+                AULNAY-SOUS-BOIS,<br />
+                FRANCE</span
+              >
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.22 2.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.08-1.08a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"
+                />
+              </svg>
+              <span>+33 6 44 68 15 19</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span></span>
+                <a
+                  href="mailto:direction@tc-consulting.tech?subject=Consulting IT Inquiry"
+                >
+                  direction@tc-consulting.tech
+                </a></span
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="nav-logo"
+            ><div class="logo-icon">CI</div>
+            <span>Consulting IT Pro</span></a
+          >
+          <p data-i18n="footer_brand_text">
+            Votre partenaire de confiance pour toutes vos solutions
+            informatiques.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_nav_title">Navigation</h4>
+          <ul>
+            <li><a href="/" data-i18n="nav_home">Accueil</a></li>
+            <li><a href="/a-propos" data-i18n="nav_about">À Propos</a></li>
+            <li><a href="/services" data-i18n="nav_services">Services</a></li>
+            <!-- <li><a href="/equipe" data-i18n="nav_team">Notre Équipe</a></li> -->
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer_legal_title">Légal</h4>
+          <ul>
+            <li>
+              <a href="/mentions-legales" data-i18n="legal_1"
+                >Mentions Légales</a
+              >
+            </li>
+            <li>
+              <a href="/confidentialite" data-i18n="legal_2">Confidentialité</a>
+            </li>
+            <li>
+              <a href="/conditions-generales" data-i18n="legal_3"
+                >Conditions Générales</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© Consulting IT. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <script src="../script.js"></script>
+    <script src="contact.js"></script>
+  </body>
+</html>
